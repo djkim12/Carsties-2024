@@ -8,9 +8,9 @@ import { User } from 'next-auth'
 import { useParams } from 'next/navigation'
 import React, { ReactNode, useCallback, useEffect, useRef } from 'react'
 import toast from 'react-hot-toast'
-import AuctionCreatedToast from '../conponents/AuctionCreatedToast'
+import AuctionCreatedToast from '../components/AuctionCreatedToast'
 import { getDetailedViewData } from '../actions/auctionActions'
-import AuctionFinishedToast from '../conponents/AuctionFinishedToast'
+import AuctionFinishedToast from '../components/AuctionFinishedToast'
 
 type Props = {
     children: ReactNode
